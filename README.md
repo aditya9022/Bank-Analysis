@@ -63,7 +63,7 @@ MySQL was used to explore and analyze the banking dataset through SQL queries, i
 **Project Type:** Data Analytics | Business Intelligence
 
 **Screenshot of Dashboard:**  
-Show what the dashboard looks like. - ![Alt_text](https://github.com/username/repo/assets/image.png).
+
 Example: ![Dashboard Preview](https://github.com/aditya9022/Bank-Analysis/blob/main/Dashboard%20Snapshot.png)
 ---
 
