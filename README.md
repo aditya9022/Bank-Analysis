@@ -65,6 +65,10 @@ MySQL was used to explore and analyze the banking dataset through SQL queries, i
 **Screenshot of Dashboard:**  
 https://github.com/aditya9022/Bank-Analysis/blob/main/Dashboard%20Snapshot.png
 
+6. Screenshots / Demos
+Show what the dashboard looks like. - L[Alt_text](https://github.com/username/repo/assets/image.png)
+Example: L[Dashboard Prevew]([https://github.com/username/repo/assets/image.png](https://github.com/aditya9022/Bank-Analysis/blob/main/Dashboard%20Snapshot.png)).
+
 ---
 
 *This project demonstrates my practical skills in SQL, Excel, data analysis, KPI reporting, and dashboard development as part of my Data Analyst learning journey.*
