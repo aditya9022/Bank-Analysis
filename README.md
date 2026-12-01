@@ -62,6 +62,8 @@ MySQL was used to explore and analyze the banking dataset through SQL queries, i
 
 **Project Type:** Data Analytics | Business Intelligence
 
+**Screenshot of Dashboard:**  
+
 ---
 
 *This project demonstrates my practical skills in SQL, Excel, data analysis, KPI reporting, and dashboard development as part of my Data Analyst learning journey.*
